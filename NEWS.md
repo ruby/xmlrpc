@@ -1,5 +1,19 @@
 # News
 
+## 0.3.6
+
+### Improvements
+
+  * GH-75 GH-76: Reduced memory allocation for building XML of deeply
+    nested values.
+    * `XMLRPC::XMLWriter::Simple#element` may return an `Array`
+      instead of a `String` now.
+    * Patch by 小田裕人
+
+### Thanks
+
+  * 小田裕人
+
 ## 0.3.5
 
 ### Improvements
