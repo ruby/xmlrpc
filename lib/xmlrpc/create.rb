@@ -43,7 +43,7 @@ module XMLRPC # :nodoc:
         if children.empty?
           "<#{name}/>"
         else
-          "<#{name}>" + children.join("") + "</#{name}>"
+          ["<#{name}>", children, "</#{name}>"]
         end
       end
 
